@@ -2,6 +2,9 @@ import numpy as np
 
 
 n = int(input("N = "))
+if (n == 0):
+    print(Don't waste your time Stupid !)
+    return
 A = np.zeros((n,n) ,dtype=float)
 for i in range (n):
     rowNo = i+1
